@@ -2,6 +2,7 @@
 document.addEventListener("DOMContentLoaded", async () => {
     const companyName = document.getElementById("company-name");
     const logout = document.getElementById("logout");
+    const customersButton = document.getElementById("customers");
 
     const { data: { user }, error } =
         await supabaseClient.auth.getUser();
@@ -19,11 +20,14 @@ document.addEventListener("DOMContentLoaded", async () => {
             .maybeSingle();
 
     if (companyError || !company) {
-        companyName.textContent =
-            "Não foi possível encontrar sua empresa.";
+        companyName.textContent = "Empresa não encontrada.";
     } else {
         companyName.textContent = company.name;
     }
+
+    customersButton.addEventListener("click", () => {
+        window.location.href = "clientes.html";
+    });
 
     logout.addEventListener("click", async () => {
         await supabaseClient.auth.signOut();
