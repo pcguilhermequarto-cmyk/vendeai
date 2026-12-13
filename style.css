@@ -1,0 +1,191 @@
+
+/* =================================
+   VENDEAI - IDENTIDADE VISUAL
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d1b;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* CABEÇALHO */
+
+.header {
+  width: 100%;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b1224;
+  border-bottom: 1px solid #1c2944;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #3685ff;
+}
+
+.login-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* APRESENTAÇÃO */
+
+.hero {
+  min-height: 85vh;
+  padding: 90px 8%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.tag {
+  color: #63a0ff;
+  background: #14264a;
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  max-width: 850px;
+  font-size: clamp(36px, 7vw, 65px);
+  line-height: 1.15;
+  margin-top: 30px;
+}
+
+.hero h1 span {
+  display: block;
+  color: #428cff;
+}
+
+.hero > p {
+  max-width: 600px;
+  color: #aab6ce;
+  margin: 25px 0;
+  font-size: 17px;
+}
+
+/* BOTÕES */
+
+.main-button {
+  display: inline-block;
+  background: linear-gradient(90deg, #2563eb, #438fff);
+  color: #ffffff;
+  padding: 15px 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.main-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #2563eb55;
+}
+
+/* FUNCIONALIDADES */
+
+.features {
+  width: 100%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 85px;
+}
+
+.feature {
+  background: #111c33;
+  border: 1px solid #233557;
+  border-radius: 16px;
+  padding: 30px 15px;
+}
+
+.feature span {
+  font-size: 35px;
+}
+
+.feature h3 {
+  margin: 12px 0 5px;
+}
+
+.feature p {
+  color: #aab6ce;
+  font-size: 14px;
+}
+
+/* SEÇÃO FINAL */
+
+.login-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: #0e1930;
+}
+
+.login-section h2 {
+  font-size: 32px;
+}
+
+.login-section p {
+  color: #aab6ce;
+  margin: 12px 0 25px;
+}
+
+/* RODAPÉ */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #71809e;
+  font-size: 13px;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 18px 6%;
+  }
+
+  .hero {
+    padding: 75px 6%;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    margin-top: 55px;
+  }
+
+  .hero > p {
+    font-size: 15px;
+  }
+
+  .login-section h2 {
+    font-size: 26px;
+  }
+}
