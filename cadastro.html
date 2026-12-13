@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar conta | VendeAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>Vende<span>AI</span></h2>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Crie sua conta</h1>
+            <p>Comece a organizar sua empresa com a VendeAI.</p>
+
+            <form id="signup-form">
+                <input
+                    type="text"
+                    id="company"
+                    placeholder="Nome da empresa"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Seu e-mail"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Crie uma senha (mínimo 6 caracteres)"
+                    minlength="6"
+                    required
+                >
+
+                <button type="submit">Criar minha conta</button>
+            </form>
+
+            <p id="message"></p>
+
+            <p>
+                Já tem uma conta?
+                <a href="login.html">Entrar</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="cadastro.js"></script>
+
+</body>
+</html>
