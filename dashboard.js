@@ -3,6 +3,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const companyName = document.getElementById("company-name");
     const logout = document.getElementById("logout");
     const customersButton = document.getElementById("customers");
+    const appointmentsButton = document.getElementById("appointments");
 
     const { data: { user }, error } =
         await supabaseClient.auth.getUser();
@@ -27,6 +28,10 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     customersButton.addEventListener("click", () => {
         window.location.href = "clientes.html";
+    });
+
+    appointmentsButton.addEventListener("click", () => {
+        window.location.href = "agendamentos.html";
     });
 
     logout.addEventListener("click", async () => {
