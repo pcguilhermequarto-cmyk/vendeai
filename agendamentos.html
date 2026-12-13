@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamentos | VendeAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>Vende<span>AI</span></h2>
+        <a href="dashboard.html">Voltar ao painel</a>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Meus agendamentos</h1>
+            <p>Organize os horários dos seus clientes.</p>
+
+            <form id="appointment-form">
+
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Nome do cliente"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="Descrição do serviço"
+                    required
+                >
+
+                <label for="scheduled-at">Data e horário</label>
+                <input
+                    type="datetime-local"
+                    id="scheduled-at"
+                    required
+                >
+
+                <button type="submit">Criar agendamento</button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <h2>Agenda</h2>
+
+            <div id="appointment-list">
+                Carregando agendamentos...
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="agendamentos.js"></script>
+
+</body>
+</html>
