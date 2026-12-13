@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes | VendeAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>Vende<span>AI</span></h2>
+        <a href="dashboard.html">Voltar ao painel</a>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Meus clientes</h1>
+            <p>Organize os contatos da sua empresa.</p>
+
+            <form id="customer-form">
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Nome do cliente"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="Telefone"
+                >
+
+                <textarea
+                    id="customer-notes"
+                    placeholder="Observações"
+                ></textarea>
+
+                <button type="submit">Cadastrar cliente</button>
+            </form>
+
+            <p id="message"></p>
+
+            <h2>Lista de clientes</h2>
+            <div id="customer-list">
+                Carregando clientes...
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="clientes.js"></script>
+
+</body>
+</html>
