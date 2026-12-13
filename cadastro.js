@@ -16,7 +16,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const { data, error } = await supabaseClient.auth.signUp({
             email,
-            password
+            password,
+            options: {
+                data: {
+                    company_name: company
+                }
+            }
         });
 
         if (error) {
@@ -24,35 +29,14 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
-        if (!data.user) {
-            message.textContent = "Não foi possível criar a conta.";
-            return;
-        }
-
         if (!data.session) {
             message.textContent =
-                "Confira seu e-mail para confirmar a conta. Depois, entre na VendeAI.";
+                "Conta criada! Confira seu e-mail para confirmar o cadastro.";
             return;
         }
 
-        const { error: companyError } = await supabaseClient
-            .from("companies")
-            .insert({
-                owner_id: data.user.id,
-                name: company
-            });
+        message.textContent = "Conta criada com sucesso!";
 
-        if (companyError) {
-            message.textContent =
-                "Conta criada, mas houve um erro ao cadastrar a empresa: " +
-                companyError.message;
-            return;
-        }
-
-        message.textContent = "Empresa cadastrada com sucesso!";
-
-        setTimeout(() => {
-            window.location.href = "dashboard.html";
-        }, 1500);
+        window.location.href = "dashboard.html";
     });
 });
